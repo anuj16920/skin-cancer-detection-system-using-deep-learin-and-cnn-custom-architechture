@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (too large for git)
+models/*.h5
+models/*.keras
+models/*.pb
+models/*.ckpt
+
+# Keep the .gitkeep files
+!models/.gitkeep
+!data/.gitkeep
+!outputs/.gitkeep
+
+# Training outputs
+outputs/*.png
+outputs/*.txt
+outputs/*.csv
+
+# Dataset (too large - users should download separately)
+ISBI2016_ISIC_Part3_Training_Data/
+
+# Data folders (users will organize their own data)
+data/benign/
+data/malignant/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Training logs
+models/*.csv
+models/training_log.csv
+models/finetuning_log.csv
